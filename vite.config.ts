@@ -3,7 +3,7 @@ import react from "@vitejs/plugin-react";
 import { VitePWA } from "vite-plugin-pwa";
 
 export default defineConfig({
-  base: process.env.GITHUB_ACTIONS ? "/claude/" : "/",
+  base: process.env.GITHUB_ACTIONS ? "/Lightmode/" : "/",
   plugins: [
     react(),
     VitePWA({
